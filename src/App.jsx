@@ -996,6 +996,7 @@ function App() {
       <div className={`${theme.bgSecondary} border-b border-gray-700 px-2 sm:px-4 py-1.5 overflow-x-auto`}>
         <div className="flex items-center gap-3 sm:gap-4 min-w-max text-sm">
           <span className="text-gray-500 text-xs font-semibold uppercase tracking-wider hidden sm:inline">My Apps:</span>
+          <a href="https://steezybrodeezy.github.io/mtg-commander-wincons/" className="text-gray-400 hover:text-yellow-400 transition-colors font-medium whitespace-nowrap">👑 Commanders</a>
           <span className="text-yellow-400 font-semibold whitespace-nowrap">🔍 Cards</span>
           <a href="https://steezybrodeezy.github.io/mtgpricetracker/" className="text-gray-400 hover:text-yellow-400 transition-colors font-medium whitespace-nowrap">📊 Prices</a>
           <a href="https://steezybrodeezy.github.io/mtgdecklist/" className="text-gray-400 hover:text-yellow-400 transition-colors font-medium whitespace-nowrap">💀 Decks</a>
