@@ -319,6 +319,25 @@ function Settings({ currentTheme, onThemeChange, onClose, cardCount, onSync, gro
           )}
         </div>
 
+        {/* More Tools */}
+        <div className={`border-t ${theme.border} pt-4 mt-4`}>
+          <h3 className={`font-medium mb-3 ${theme.text}`}>More Tools</h3>
+          <a
+            href="https://steezybrodeezy.github.io/mtg-commander-wincons/"
+            target="_blank"
+            rel="noopener"
+            className={`flex items-center justify-between p-3 ${theme.bgTertiary} rounded-lg border ${theme.border} hover:opacity-90 transition-opacity`}
+          >
+            <div>
+              <p className={theme.text}>👑 Commander Win Cons</p>
+              <p className={`${theme.textSecondary} text-sm`}>
+                A living catalog of EDH commanders organized by how they actually win
+              </p>
+            </div>
+            <span className={`${theme.textSecondary} text-lg`}>→</span>
+          </a>
+        </div>
+
         {/* About */}
         <div className={`border-t ${theme.border} pt-4 mt-4`}>
           <h3 className={`font-medium mb-3 ${theme.text}`}>About</h3>

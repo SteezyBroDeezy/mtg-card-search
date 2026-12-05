@@ -1045,17 +1045,6 @@ function App() {
               <span className="hidden md:inline">Prices</span>
             </button>
 
-            <a
-              href="https://steezybrodeezy.github.io/mtg-commander-wincons/"
-              target="_blank"
-              rel="noopener"
-              className={`p-2 sm:px-3 sm:py-2 ${theme.bgTertiary} rounded-lg border ${theme.borderAccent || theme.border} hover:opacity-90 transition-opacity flex items-center gap-1`}
-              title="Commander Win Cons — EDH commanders by how they win"
-            >
-              <span>👑</span>
-              <span className="hidden md:inline">Win Cons</span>
-            </a>
-
             <button
               onClick={() => setShowSettings(true)}
               className={`p-2 sm:px-3 sm:py-2 ${theme.bgTertiary} rounded-lg border ${theme.borderAccent || theme.border} hover:opacity-90 transition-opacity`}
